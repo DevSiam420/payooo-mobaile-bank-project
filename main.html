@@ -104,7 +104,7 @@
             <img class="mx-auto" src="./assets/purse1.png" alt="" />
             <h5 class="text-center">Pay bill</h5>
           </div>
-          <div class="p-5 rounded-md border items-center">
+          <div id="transaction-box" class="p-5 rounded-md border items-center">
             <img
               class="mx-auto"
               src="./assets/transaction1.png
@@ -113,6 +113,9 @@
             />
             <h5 class="text-center">Tranjection</h5>
           </div>
+
+
+
         </div>
       </section>
       <!-- add monay- section -->
@@ -190,7 +193,7 @@
           <form class="bg-white rounded-xl shadow-lg p-4 w-11/12 mx-auto">
             <label class="font-semibold text-sm block mb-1">Agent Number</label>
             <input
-              id="account-number"
+              id="cashout-account-number"
               type="number"
               placeholder="Enter your account number"
               class="w-full bg-slate-100 p-3 rounded-xl mb-4 outline-none"
@@ -211,16 +214,74 @@
               class="w-full bg-slate-100 p-3 rounded-xl mb-5 outline-none"
             />
 
-            <button
+            <button type="button"
               id="cash-out-btn"
               class="w-full bg-blue-600 text-white p-3 rounded-full text-lg font-semibold transition-all duration-300 ease-out hover:bg-blue-700 hover:scale-105 hover:shadow-lg"
             >
               Withdraw Money
             </button>
+         
           </form>
         </div>
       </section>
+      <!-- ------Transaction Section ------- -->
+       <section id="transaction" class="mt-10">
+           <div class="flex justify-between">
+            <div>
+            <h1 class="font-bold text-xl">Transection History</h1>
+           </div>
+           <div>
+            <a class="border rounded-sm px-1" href="">view all</a>
+           </div>
+           </div>
+           <!-- history cards  -->
+            <div class="pt-10"> 
+              <div class="flex p-3 rounded-md shadow-lg gap-4 bg-[#FFFFFF] mt-4 transition transform 
+    hover:scale-103">
+              <div class="bg-slate-200 p-3 rounded-full">
+                <img src="./assets/wallet1.png" alt="">
+              </div>
+              <div>
+                <h1 class="font-semibold">Electricity Bill</h1>
+                <p class="text-gray-400">Today 01:44 AM</p>
+              </div>
+            </div>
+              <div class="flex p-3 rounded-md shadow-lg gap-4 bg-[#FFFFFF] mt-4 transition transform 
+    hover:scale-103">
+              <div class="bg-slate-200 p-3 rounded-full">
+                <img src="./assets/wallet1.png" alt="">
+              </div>
+              <div>
+                <h1 class="font-semibold">Electricity Bill</h1>
+                <p class="text-gray-400">Today 01:44 AM</p>
+              </div>
+            </div>
+              <div class="flex p-3 rounded-md shadow-lg gap-4 bg-[#FFFFFF] mt-4 transition transform 
+    hover:scale-103 ">
+              <div class="bg-slate-200 p-3 rounded-full">
+                <img src="./assets/wallet1.png" alt="">
+              </div>
+              <div>
+                <h1 class="font-semibold">Electricity Bill</h1>
+                <p class="text-gray-400">Today 01:44 AM</p>
+              </div>
+            </div>
+              <div class="flex p-3 rounded-md shadow-lg gap-4 bg-[#FFFFFF] mt-4 transition transform 
+    hover:scale-103 ">
+              <div class="bg-slate-200 p-3 rounded-full">
+                <img src="./assets/wallet1.png" alt="">
+              </div>
+              <div>
+                <h1 class="font-semibold">Electricity Bill</h1>
+                <p class="text-gray-400">Today 01:44 AM</p>
+              </div>
+            </div>
+            </div>
+       </section>
       <script src="./script.js/add-money.js"></script>
       <script src="./script.js/utilities.js"></script>
+      <script src="./script.js/toggle.js"></script>
+      <script src="./script.js/cashout.js"></script>
+      <script src="./script.js/transaction-history.js"></script>
   </body>
 </html>

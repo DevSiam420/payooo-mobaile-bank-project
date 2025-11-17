@@ -44,7 +44,8 @@ document.getElementById("add-money-btn").addEventListener("click", function (eve
     if (accoutnNumber.length === 11) {
         if (pin === 1234) {
             const sum = mainBalance + amount ;
-            document.getElementById("main-balance").innerText = sum ;
+            // document.getElementById("main-balance").innerText = sum ;
+            setInnerTextById("main-balance", sum);
         }
         else{
             alert("Invalid pin");
